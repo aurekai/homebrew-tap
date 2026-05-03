@@ -1,10 +1,10 @@
 class Aurekai < Formula
   desc "Operating fabric for intelligent work"
   homepage "https://github.com/aurekai/aurekai"
-  url "https://registry.npmjs.org/@aurekai/runtime/-/runtime-0.8.0-alpha.1.tgz"
-  sha256 "5dcf11dcef79fea6c40eff76e493a68af7f7dec1be057d3c70b4100dc6c41bbf"
-  license "MIT"
-  version "0.8.0-alpha.1"
+  url "https://registry.npmjs.org/@aurekai/runtime/-/runtime-0.8.0-alpha.2.tgz"
+  sha256 "1bc6ba74a35da42a9a19573d085acf126b9f68e7c42383643e64179a7e95a6c6"
+  license "Apache-2.0"
+  version "0.8.0-alpha.2"
 
   depends_on "node"
 
